@@ -87,27 +87,8 @@ My experience spans both **JavaScript/TypeScript and Python ecosystems**, allowi
 * Modular Architecture
 * SOLID Principles
 * MVC Architecture
+* Micro-service
 ---
-
-## 🚀 Featured Development Areas
-
-```text
-Frontend
-   ↓
-React / Next.js / TypeScript
-   ↓
-API Layer
-   ↓
-Node.js / Express / NestJS / FastAPI
-   ↓
-Business Logic
-   ↓
-PostgreSQL / MongoDB
-   ↓
-Redis / Kafka / RabbitMQ
-   ↓
-Docker / CI-CD / Cloud
-```
 
 I am particularly interested in building **large-scale systems where frontend, backend, databases, real-time communication, messaging, and AI services work together as one platform.**
 
