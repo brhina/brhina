@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 ### 🚀 Full-Stack Software Engineer
 
-Software Engineer and Full-Stack Developer focused on building **scalable, maintainable, and production-ready software systems**.
+Full-Stack Developer focused on building **scalable, maintainable, and production-ready software systems**.
 
 I specialize in modern web application development, enterprise systems, REST APIs, database architecture, real-time communication, and AI-powered applications. I enjoy turning complex business requirements into reliable software solutions with clean architecture and strong engineering practices.
 
@@ -132,19 +132,6 @@ I am particularly interested in building **large-scale systems where frontend, b
   />
 </p>
 
----
-
-## 🤝 Open to Opportunities
-
-I am interested in:
-
-* Full-Stack Software Engineering
-* Backend Engineering
-* React & Next.js Development
-* Node.js & NestJS Development
-* Python & FastAPI Development
-* AI-Powered Applications
-* Developing Agentic AI and RAG systems
 ---
 
 ## 📫 Connect With Me
